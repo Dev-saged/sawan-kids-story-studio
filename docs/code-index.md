@@ -4,7 +4,7 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 130 ملفاً · 33800 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> 130 ملفاً · 33805 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
 > الأكبر: package-lock.json 2659 · StorySetupForm.tsx 2455 · server.ts 2065 · StoryReader.tsx 1310 · SelfTest.tsx 1237 · gemini.ts 1090 · video.ts 1054 · dailyIdeas.ts 744
 
 ### ./
@@ -158,5 +158,5 @@
 ### src/shared/
 - modelRules.ts (25)
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 <!-- repomap:auto:end -->
